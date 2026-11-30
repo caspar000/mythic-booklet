@@ -1,6 +1,5 @@
 ---
 number: 2
-title: Session 2
 date: 2026-11-29
 knights:
   - the-chain-knight
